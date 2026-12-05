@@ -1,0 +1,1 @@
+Original locally hosted SVG banner, status badge and consistent technology tiles for the profile README. Technology tiles are typographic identifiers, not official brand logo artwork.
